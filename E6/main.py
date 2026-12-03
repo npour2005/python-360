@@ -57,7 +57,45 @@
 # print(d.minus(1,2))
 
 
-from calculator import add, minus
+# from calculator import add, minus
 
-print(add(1, 2))
-print(minus(1, 2))
+# print(add(1, 2))
+# print(minus(1, 2))
+
+# import math
+
+# print(math.sqrt(25))
+# print(math.factorial(5))
+# print(math.gcd(24,36))
+# print(math.pi)
+# print(math.ceil(3.2))
+# print(math.floor(3.7))
+# print(math.log(2))
+# print(math.log10(2))
+# print(math.pow(2,3))
+
+
+# import random
+
+# # score = random.randint(1,20)
+
+# # print(score)
+
+# users = ["ali","reza","hasan"]
+# winner = random.choice(users)
+# random.shuffle(users)
+# print(winner)
+
+
+# import os
+
+# # print(os.getcwd())
+
+# if os.path.exists("repports"):
+#     print("vojod dasht")
+
+
+from datetime import datetime
+
+now = datetime.now()
+print(now.strftime("%y - %m - %d &&&&& %M -- %H"))
