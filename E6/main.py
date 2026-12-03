@@ -95,7 +95,7 @@
 #     print("vojod dasht")
 
 
-from datetime import datetime
+# from datetime import datetime
 
-now = datetime.now()
-print(now.strftime("%y - %m - %d &&&&& %M -- %H"))
+# now = datetime.now()
+# print(now.strftime("%y - %m - %d &&&&& %M -- %H"))
