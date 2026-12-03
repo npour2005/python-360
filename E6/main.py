@@ -51,7 +51,13 @@
 # print(res)
 
 
-import calculator
+# import calculator as d
 
-print(calculator.add(1,2))
-print(calculator.minus(1,2))
+# print(d.add(1,2))
+# print(d.minus(1,2))
+
+
+from calculator import add, minus
+
+print(add(1, 2))
+print(minus(1, 2))
